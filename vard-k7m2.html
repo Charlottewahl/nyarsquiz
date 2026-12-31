@@ -3,21 +3,21 @@
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
 <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--blue:#1a2ac9;--deep:#101b8f;--pink:#ffb5cb;--lemon:#f6ee5a;--ink:#0c1350;--line:#c9cde8}
-*{box-sizing:border-box;min-width:0}body{margin:0;background:#fff;color:var(--ink);font:16px/1.45 "Familjen Grotesk",system-ui,sans-serif;padding-bottom:110px}
-.top{background:var(--blue);color:#fff;padding:18px max(18px,calc(50vw - 440px)) 26px}.top p{margin:0;color:var(--pink);font-weight:500}
+:root{color-scheme:dark;--blue:#1c170d;--deep:#1c170d;--pink:#e6cd92;--lemon:#e9bd4a;--ink:#15110a;--txt:#fff9ea;--line:#5b4a22}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:#0b0a08;color:var(--txt);font:16px/1.45 "Familjen Grotesk",system-ui,sans-serif;padding-bottom:110px}
+.top{border-bottom:2px solid var(--lemon);background:var(--blue);color:#fff;padding:18px max(18px,calc(50vw - 440px)) 26px}.top p{margin:0;color:var(--pink);font-weight:500}
 h1{font-size:clamp(26px,5vw,40px);line-height:1.12;margin:6px 0 12px}h2{font-size:20px;margin:0}
 .key{display:inline-block;background:var(--lemon);color:var(--ink);border-radius:10px;padding:8px 12px;font-weight:700}.key small{font-weight:500;display:block}
 main{max-width:916px;margin:0 auto;padding:20px 18px;display:grid;gap:16px}
-button,input,select{font:inherit;min-height:44px;border-radius:10px;border:2px solid var(--line);background:#fff;color:var(--ink);padding:8px 14px}button{cursor:pointer;font-weight:700}button:disabled{opacity:.4}
-:focus-visible{outline:3px solid #e0467a;outline-offset:2px}.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.t{border-top:2px solid var(--line);padding:14px 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 14px;align-items:center}.t b{font-size:18px}.t .a{font-size:20px;overflow-wrap:anywhere}.t .a.ok{background:var(--lemon);padding:0 6px;border-radius:6px;justify-self:start}
-.p{display:flex;gap:6px}.p button{min-width:48px;font-size:18px}.p .on{background:var(--blue);color:#fff;border-color:var(--blue)}
+button,input,select{font:inherit;min-height:44px;border-radius:10px;border:2px solid var(--line);background:#231d11;color:var(--txt);padding:8px 14px}button{cursor:pointer;font-weight:700}button:disabled{opacity:.4}
+:focus-visible{outline:3px solid #fff;outline-offset:2px}.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.t{border-top:2px solid var(--line);padding:14px 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 14px;align-items:center}.t b{font-size:18px}.t .a{font-size:20px;overflow-wrap:anywhere}.t .a.ok{color:var(--ink);background:var(--lemon);padding:0 6px;border-radius:6px;justify-self:start}
+.p{display:flex;gap:6px}.p button{min-width:48px;font-size:18px}.p .on{background:var(--lemon);color:var(--ink);border-color:var(--lemon)}
 .dot{display:inline-block;width:11px;height:11px;border-radius:50%;background:#b9bdd6;margin-right:7px}.dot.on{background:#1b9e4b}
-.life{background:var(--pink);border:0;min-height:32px;padding:2px 10px;font-size:14px}
-.join{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;border-top:2px solid var(--line);padding:16px 0}.join svg{width:120px;height:120px;display:block}.join input{width:100%}.join .row{margin-top:8px}
-footer{position:fixed;inset:auto 0 0;background:var(--deep);padding:12px max(18px,calc(50vw - 440px)) calc(12px + env(safe-area-inset-bottom,0px));display:flex;gap:10px}footer button{min-height:56px;font-size:18px}footer .go{flex:1;background:var(--lemon);border-color:var(--lemon)}footer .bk{background:none;color:#fff;border-color:#6671d8}
-#net{background:var(--pink);padding:8px 18px;text-align:center;font-weight:500}[hidden]{display:none!important}ol{margin:0;padding:0;list-style:none}ol li{display:flex;justify-content:space-between;border-top:2px solid var(--line);padding:8px 0;font-weight:700;font-size:18px}
+.life{color:var(--ink);background:var(--pink);border:0;min-height:32px;padding:2px 10px;font-size:14px}
+.join{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;border-top:2px solid var(--line);padding:16px 0}.join svg{width:120px;height:120px;display:block;background:#fff;padding:7px;border-radius:8px}.join input{width:100%}.join .row{margin-top:8px}
+footer{border-top:2px solid var(--lemon);position:fixed;inset:auto 0 0;background:var(--deep);padding:12px max(18px,calc(50vw - 440px)) calc(12px + env(safe-area-inset-bottom,0px));display:flex;gap:10px}footer button{min-height:56px;font-size:18px}footer .go{color:var(--ink);flex:1;background:var(--lemon);border-color:var(--lemon)}footer .bk{background:none;color:#fff;border-color:var(--line)}
+#net{color:var(--ink);background:var(--pink);padding:8px 18px;text-align:center;font-weight:500}[hidden]{display:none!important}ol{margin:0;padding:0;list-style:none}ol li{display:flex;justify-content:space-between;border-top:2px solid var(--line);padding:8px 0;font-weight:700;font-size:18px}
 </style></head><body>
 <div id="net">Ansluter …</div><div id="app"></div>
 <script src="https://cdn.jsdelivr.net/npm/mqtt@5.10.1/dist/mqtt.min.js"></script>
@@ -79,7 +79,7 @@ STEPS.push({k:'end'},...['q','rev'].map(k=>({k,tie:1,n:'U',t:TIE.text,a:TIE.answ
 const BROKERS=window.__brokers||['wss://broker.hivemq.com:8884/mqtt','wss://broker.emqx.io:8084/mqtt'];
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`),rid=n=>Array.from(crypto.getRandomValues(new Uint8Array(n)),b=>'abcdefghjkmnpqrstuvwxyz23456789'[b%31]).join('');
 const KEY='nyq-host';let G;try{G=JSON.parse(localStorage.getItem(KEY))}catch{}
-const fresh=o=>({room:rid(10),run:rid(6),pos:0,ver:3,board:false,Q:{},teams:[{id:rid(4),name:'Lag 1'},{id:rid(4),name:'Lag 2'}],base:'',...o});
+const fresh=o=>({room:rid(10),run:rid(6),pos:0,ver:3,Q:{},teams:[{id:rid(4),name:'Lag 1'},{id:rid(4),name:'Lag 2'}],base:'',...o});
 if(!G?.room)G=fresh();if(G.ver===2)G=fresh({room:G.room,base:G.base,teams:G.teams});if(G.ver!==3)G=fresh({room:G.room,base:G.base,teams:G.teams.map((t,i)=>({id:t.id,name:'Lag '+(i+1)}))});
 const top_=()=>`nyq26/${G.room}/`,on={},cl=[];let lastV=0;
 const st=()=>STEPS[G.pos],Q=(n=st().n)=>G.Q[n]??={open:false,shown:false,rev:false,marks:{},ans:{},life:{}};
@@ -90,17 +90,17 @@ const gain=(id,s)=>s.ns.reduce((a,n)=>a+(G.Q[n]?.marks[id]||0),0);
 const rank=t=>1+G.teams.filter(x=>score(x.id,1)>score(t.id,1)).length;
 const isQ=s=>s.k==='q'||s.k==='rev';
 function pub(){
-  const s=st(),o={v:lastV=Math.max(Date.now(),lastV+1),run:G.run,phase:G.board||s.k==='top'?'board':s.k==='rev'?'q':s.k,q:G.pos,teams:G.teams.map(t=>({id:t.id,name:t.name,named:!!t.named,score:score(t.id)}))};
+  const s=st(),o={v:lastV=Math.max(Date.now(),lastV+1),run:G.run,phase:s.k==='top'?'board':s.k==='rev'?'q':s.k==='q'&&!Q().shown?'read':s.k,q:G.pos,teams:G.teams.map(t=>({id:t.id,name:t.name,named:!!t.named,score:score(t.id)}))};
   if(s.k==='round')Object.assign(o,s.rv?{kicker:'Genomgång',title:s.r.title,intro:'Nu går vi igenom svaren och delar ut poäng.'}:{title:s.r.title,intro:s.r.intro});
-  if(s.k==='top'&&!G.board){o.kicker='Efter '+s.r.title.split(':')[0].toLowerCase();o.title='Topplista';for(const t of o.teams)t.gain=gain(t.id,s)}
+  if(s.k==='top'){o.kicker='Efter '+s.r.title.split(':')[0].toLowerCase();o.title='Topplista';for(const t of o.teams)t.gain=gain(t.id,s)}
   if(isQ(s)){const q=Q(),rv=s.k==='rev';Object.assign(o,{label:(rv?'Genomgång · ':'')+(s.tie?'Utslagsfråga':'Fråga '+s.n+' av '+nr)+' · '+s.r.who,open:!rv&&q.open,choices:s.r.choices,num:!!s.tie,ends:q.ends,dur:s.r.secs});
-    Array.isArray(s.t)?o.clues=s.t:o.text=s.t;if(!o.open)o.given=q.ans;if(rv){o.answer=s.a;o.marks=q.marks}
+    if(rv||q.shown)o.text=s.t;if(!o.open)o.given=q.ans;if(rv){o.answer=s.a;o.marks=q.marks}
     if(!rv&&s.r.life){o.life={};o.lifeNow={};for(const t of G.teams){o.life[t.id]=left(t.id);o.lifeNow[t.id]=q.life[t.id]===true}}}
   for(const c of cl)c.publish(top_()+'state',JSON.stringify(o),{qos:1,retain:true});
 }
 function save(p=true){try{localStorage.setItem(KEY,JSON.stringify(G))}catch{}if(p)pub();draw()}
-function go(p){const o=st();if(o.k==='q')Q().open=false;G.pos=Math.max(0,Math.min(STEPS.length-1,p));G.board=false;const s=st();
-  if(s.k==='q'){const q=Q();if(!q.shown){q.shown=q.open=true;if(s.r.secs)q.ends=Date.now()+s.r.secs*1000+700}}if(s.k==='rev'){Q().rev=true;Q().open=false}scrollTo(0,0);save()}
+function go(p){const o=st();if(o.k==='q')Q().open=false;G.pos=Math.max(0,Math.min(STEPS.length-1,p));const s=st();
+  if(s.k==='rev'){Q().rev=true;Q().open=false}if(s.k==='top')for(const n of s.ns)if(G.Q[n])G.Q[n].rev=true;if(s.k==='end')for(const q of Object.values(G.Q))q.rev=true;scrollTo(0,0);save()}
 const link=t=>{let b=G.base.trim()||(location.protocol==='file:'?'':new URL('index.html',location.href).href);return b?b.split('#')[0]+`#r=${G.room}&t=${t.id}`:''};
 const qr=u=>{try{const q=qrcode(0,'M');q.addData(u);q.make();return q.createSvgTag({cellSize:4,margin:0,scalable:true})}catch{return''}};
 function draw(){
@@ -113,17 +113,17 @@ function draw(){
     foot=`<button class="go" data-a="next"${G.teams.length?'':' disabled'}>Starta quizet</button>`;
   }else{
     const jump=`<select id="jump" aria-label="Hoppa till">${STEPS.map((x,i)=>`<option value="${i}"${i===G.pos?' selected':''}>${x.k==='lobby'?'Lag och länkar':x.k==='round'?(x.rv?'Genomgång: ':'')+esc(x.r.title):x.k==='top'?'Topplista efter '+esc(x.r.title.split(':')[0].toLowerCase()):x.k==='end'?'Slutställning':(x.k==='rev'?'Svar: ':'')+(x.tie?'Utslagsfråga':'Fråga '+x.n)}</option>`).join('')}</select>`;
-    const tools=`<div class="row">${jump}${s.k!=='end'?`<button data-a="board" aria-pressed="${G.board}">${G.board?'Dölj ställningen':'Visa ställningen för lagen'}</button>`:''}</div>`;
+    const tools=`<div class="row">${jump}</div>`;
     const list=()=>`<ol>${[...G.teams].sort((a,b)=>score(b.id,1)-score(a.id,1)).map(t=>`<li><span><span class="dot ${on[t.id]?'on':''}" data-dot="${t.id}"></span>${s.k==='top'||s.k==='end'?rank(t)+'. ':''}${esc(t.name)}</span><span>${s.k==='top'?`<small style="font-weight:500">+${gain(t.id,s)} i ronden</small> &nbsp; `:''}${score(t.id,1)} p</span></li>`).join('')}</ol>`;
-    if(s.k==='round'){h=`<div class="top"><p>${s.rv?'Genomgång':'Läs upp'}</p><h1>${esc(s.r.title)}</h1><p>${s.rv?'Gå igenom svaren ett i taget. Rätt svar visas på telefonerna först nu.':esc(s.r.intro)}</p></div><main>${list()}${tools}</main>`;foot=`<button class="go" data-a="next">${s.rv?'Visa svaret på fråga':'Visa fråga'} ${STEPS[G.pos+1].n}</button>`}
+    if(s.k==='round'){h=`<div class="top"><p>${s.rv?'Genomgång':'Läs upp'}</p><h1>${esc(s.r.title)}</h1><p>${s.rv?'Gå igenom svaren ett i taget. Rätt svar visas på telefonerna först nu.':esc(s.r.intro)}</p></div><main>${list()}${tools}</main>`;foot=`<button class="go" data-a="next">${s.rv?'Visa svaret på fråga':'Till fråga'} ${STEPS[G.pos+1].n}</button>`}
     else if(s.k==='top'){h=`<div class="top"><p>Efter ${esc(s.r.title.split(':')[0].toLowerCase())}</p><h1>Topplista</h1><p>Visas på alla telefoner nu.</p></div><main>${list()}<div class="row">${jump}</div></main>`;foot='<button class="go" data-a="next">Nästa rond</button>'}
     else if(s.k==='end'){h=`<div class="top"><p>Klart!</p><h1>Slutställning</h1></div><main>${list()}<div class="row">${s.last?'':'<button data-a="next">Kör utslagsfråga</button>'}<button data-a="reset" id="reset">Börja om från början</button>${jump}</div></main>`}
     else{const q=Q(),rv=s.k==='rev',P=s.r.pts||[0,1];
-      h=`<div class="top"><p>${rv?'Genomgång · ':''}${s.tie?'Utslagsfråga':`Fråga ${s.n} av ${nr}`} · ${esc(s.r.who)} <span id="clock"></span></p><h1>${Array.isArray(s.t)?s.t.map(c=>esc(c[0]+': '+c[1])).join('<br>'):esc(s.t)}</h1><div class="key"><small>${rv?'Visas för lagen':'Rätt svar, bara du ser det'}</small>${esc(s.a)}</div></div><main><div>
-      ${G.teams.map(t=>{const a=q.ans[t.id],m=q.marks[t.id],d=s.tie&&a?Math.abs(parseInt(a.replace(/\D/g,'')||'0',10)-TIE.num):null;return`<div class="t"><div><span class="dot ${on[t.id]?'on':''}" data-dot="${t.id}"></span><b>${esc(t.name)}</b> ${score(t.id,1)} p ${q.life[t.id]===true?`<button class="life" data-life="${t.id}" title="Ångra livlinan">Livlina använd ✕</button>`:''}</div><div class="p" role="group" aria-label="Poäng till ${esc(t.name)}">${P.map(p=>`<button data-m="${t.id}" data-p="${p}" class="${m===p?'on':''}" aria-pressed="${m===p}">${p}</button>`).join('')}</div><div class="a ${right(s,a)?'ok':''}">${a?esc(a):'<span style="color:#5b628f">Inget svar än</span>'}${d!=null?` <small>(${d.toLocaleString('sv-SE')} ifrån)</small>`:''}</div></div>`}).join('')}</div>
+      h=`<div class="top"><p>${rv?'Genomgång · ':''}${s.tie?'Utslagsfråga':`Fråga ${s.n} av ${nr}`} · ${esc(s.r.who)} <span id="clock"></span></p>${rv||q.shown?'':'<p style="color:#fff">Läs upp frågan. Lagen ser den inte än.</p>'}<h1>${Array.isArray(s.t)?s.t.map(c=>esc(c[0]+': '+c[1])).join('<br>'):esc(s.t)}</h1><div class="key"><small>${rv?'Visas för lagen':'Rätt svar, bara du ser det'}</small>${esc(s.a)}</div></div><main><div>
+      ${G.teams.map(t=>{const a=q.ans[t.id],m=q.marks[t.id],d=s.tie&&a?Math.abs(parseInt(a.replace(/\D/g,'')||'0',10)-TIE.num):null;return`<div class="t"><div><span class="dot ${on[t.id]?'on':''}" data-dot="${t.id}"></span><b>${esc(t.name)}</b> ${score(t.id,1)} p ${q.life[t.id]===true?`<button class="life" data-life="${t.id}" title="Ångra livlinan">Livlina använd ✕</button>`:''}</div><div class="p" role="group" aria-label="Poäng till ${esc(t.name)}">${P.map(p=>`<button data-m="${t.id}" data-p="${p}" class="${m===p?'on':''}" aria-pressed="${m===p}">${p}</button>`).join('')}</div><div class="a ${right(s,a)?'ok':''}">${a?esc(a):'<span style="color:#b3a27a">Inget svar än</span>'}${d!=null?` <small>(${d.toLocaleString('sv-SE')} ifrån)</small>`:''}</div></div>`}).join('')}</div>
       ${s.r.choices?'<div class="row"><button data-a="auto">Godkänn alla rätta svar</button></div>':''}
-      <div class="row">${rv?'':q.open?(s.r.secs?'<button data-a="more">Starta om tiden</button>':''):'<button data-a="open">Öppna för svar igen</button>'}</div>${tools}</main>`;
-      const nx=STEPS[G.pos+1];foot=!rv&&q.open?'<button class="go" data-a="lock">Stäng och visa upp svaren</button>':`<button class="go" data-a="next">${rv?(nx.k==='rev'?'Nästa svar':nx.k==='top'?'Visa topplistan':'Slutställning'):nx.k==='q'?'Nästa fråga':'Till genomgången'}</button>`}
+      <div class="row">${rv?'':q.open?(s.r.secs?'<button data-a="more">Starta om tiden</button>':''):q.shown?'<button data-a="open">Öppna för svar igen</button>':''}</div>${tools}</main>`;
+      const nx=STEPS[G.pos+1];foot=!rv&&!q.shown?'<button class="go" data-a="show">Visa frågan för lagen</button>':!rv&&q.open?'<button class="go" data-a="lock">Stäng och visa upp svaren</button>':`<button class="go" data-a="next">${rv?(nx.k==='rev'?'Nästa svar':nx.k==='top'?'Visa topplistan':'Slutställning'):nx.k==='q'?'Nästa fråga':'Till genomgången'}</button>`}
     foot=`<button class="bk" data-a="back">Tillbaka</button>`+foot;
   }
   A.innerHTML=h+`<footer>${foot}</footer>`;
@@ -137,7 +137,7 @@ document.addEventListener('click',async e=>{
   if(d.copy){const u=link(G.teams.find(t=>t.id===d.copy));try{await navigator.clipboard.writeText(u);b.textContent='Kopierad'}catch{b.outerHTML=`<input readonly value="${esc(u)}" aria-label="Länk">`}return}
   if(d.del){G.teams=G.teams.filter(t=>t.id!==d.del);return save()}
   ({next:()=>go(G.pos+1),back:()=>go(G.pos-1),add:()=>{G.teams.push({id:rid(4),name:'Lag '+(G.teams.length+1)});save()},
-    board:()=>{G.board=!G.board;save()},lock:()=>{q.open=false;save()},
+    show:()=>{q.shown=q.open=true;if(s.r.secs)q.ends=Date.now()+s.r.secs*1000+700;save()},lock:()=>{q.open=false;save()},
     open:()=>{q.open=true;delete q.ends;save()},more:()=>{q.ends=Date.now()+s.r.secs*1000+700;save()},
     auto:()=>{for(const t of G.teams)q.marks[t.id]=right(s,q.ans[t.id])?1:0;save()},
     reset:()=>{if(Date.now()-armed>4000){armed=Date.now();b.textContent='Säker? Tryck igen för att nollställa';return}G=fresh({room:G.room,base:G.base,teams:G.teams.map((t,i)=>({id:t.id,name:'Lag '+(i+1)}))});save()}})[d.a]?.();
